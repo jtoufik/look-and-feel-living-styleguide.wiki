@@ -25,6 +25,6 @@ Hieronder is te zien hoe ik dit heb gerealiseerd.
 
 ![image](https://user-images.githubusercontent.com/112856590/203957472-e548c3a6-ab54-4ec7-843e-4036d34352fb.png)
 
-Ik heb de buttons in drie verschillende categorieën getoond hoe we ze kunnen gebruiken. 
+Ik heb de buttons in drie verschillende manieren getoond, hoe we ze kunnen gebruiken. 
 
 
